@@ -1,0 +1,687 @@
+{
+    "Database_System_Partisipasi_Rakyat_Konoha": {
+        "Sumber_Portal_Resmi_Regulasi_UU": [
+            {
+                "id_data":"PRRU-001",
+                "nama_pejabat":"susilo",
+                "jabatan":"Kepala bagian sidang",
+                "dapil":"jakarta"
+            },
+            {
+                "id_data":"PRRU-002",
+                "nama_pejabat":"basuri",
+                "jabatan":"wakil kepala sidang",
+                "dapil":"jakarta"
+            },
+            {
+                "id_data":"PRRU-003",
+                "nama_pejabat":"satsuki",
+                "jabatan":"menteri luar negeri dari jepang",
+                "dapil":"jepang"
+            },
+            {
+                "id_data":"PRRU-004",
+                "nama_pejabat":"ahmad",
+                "jabatan":"sekretaris 1 DPR",
+                "dapil":"jawa tengah"
+            },
+            {
+                "id_data":"PRRU-005",
+                "nama_pejabat":"abdul",
+                "jabatan":"sekretaris 2 DPR",
+                "dapil":"jawa tengah"
+            },
+            {
+                "id_data":"PRRU-006",
+                "nama_pejabat":"nina",
+                "jabatan":"sekretaris 3 DPR",
+                "dapil":"jawa timur"
+            },
+            {
+                "id_data":"PRRU-007",
+                "nama_pejabat":"sinta",
+                "jabatan":"sekretaris 4 DPR",
+                "dapil":"jawa barat"
+            },
+            {
+                "id_data":"PRRU-008",
+                "nama_pejabat":"maha",
+                "jabatan":"kepala keuangan DPR",
+                "dapil":"sumatra utara"
+            },
+            {
+                "id_data":"PRRU-009",
+                "nama_pejabat":"rani",
+                "jabatan":"wakil kepala keuangan DPR",
+                "dapil":"sumatra utara"
+            },
+            {
+                "id_data":"PRRU-010",
+                "nama_pejabat":"raya",
+                "jabatan":"bendahara",
+                "dapil":"sumatra barat"
+            },
+            {
+                "id_data":"PRRU-011",
+                "nama_pejabat":"jaya",
+                "jabatan":"bendahara 2",
+                "dapil":"kalimantan"
+            },
+            {
+                "id_data":"PRRU-012",
+                "nama_pejabat":"Robertjoppy",
+                "jabatan":"anggota DPR",
+                "dapil":"sulawesi barat"
+            },
+            {
+                "id_data":"PRRU-013",
+                "nama_pejabat":"fauji helga",
+                "jabatan":"anggota DPR",
+                "dapil":"papua"
+            },
+            {
+                "id_data":"PRRU-014",
+                "nama_pejabat":"Rico sia",
+                "jabatan":"anggota DPR",
+                "dapil":"jawa tengah"
+            },
+            {
+                "id_data":"PRRU-015",
+                "nama_pejabat":"robert rouw",
+                "jabatan":"anggota DPR",
+                "dapil":"papua"
+            },
+            {
+                "id_data":"PRRU-016",
+                "nama_pejabat":"paulus ubruangge",
+                "jabatan":"anggota DPR",
+                "dapil":"bali"
+            },
+            {
+                "id_data":"PRRU-017",
+                "nama_pejabat":"arjuna sakir",
+                "jabatan":"anggota DPR",
+                "dapil":"jawa timur"
+            },
+            {
+                "id_data":"PRRU-018",
+                "nama_pejabat":"soedeson tandra",
+                "jabatan":"anggota DPR",
+                "dapil":"timor timur"
+            },
+            {
+                "id_data":"PRRU-019",
+                "nama_pejabat":"kamarudin watubun",
+                "jabatan":"kepala daerah papua",
+                "dapil":"papua"
+            },
+            {
+                "id_data":"PRRU-020",
+                "nama_pejabat":"sulaeman L.",
+                "jabatan":"wakil kepala daerah papua",
+                "dapil":"papua"
+            },
+            {
+                "id_data":"PRRU-021",
+                "nama_pejabat":"edoardus kaize",
+                "jabatan":"pegurus semua naga pengawal presiden",
+                "dapil":"aceh"
+            },
+            {
+                "id_data":"PRRU-022",
+                "nama_pejabat":"obet rumbruren",
+                "jabatan":"pengurus data naga peliharaan",
+                "dapil":"kalimantan"
+            },
+            {
+                "id_data":"PRRU-023",
+                "nama_pejabat":"cheroline chireye",
+                "jabatan":"sebagai pengurus etika tuan putri",
+                "dapil":"jakarta"
+            },
+            {
+                "id_data":"PRRU-024",
+                "nama_pejabat":"alfons manibul",
+                "jabatan":"pendata semua senjata api di konoha",
+                "dapil":"papua barat"
+            },
+            {
+                "id_data":"PRRU-025",
+                "nama_pejabat":"tonny tebas",
+                "jabatan":"keuangan logistik perang",
+                "dapil":"yogyakarta"
+            }
+        ],
+        "Sumber_Badan_Pusat_Statistik_Konoha":[
+            {
+                "id_data":"BPSK-001",
+                "daerah":"aceh",
+                "status_kemiskinan":"tinggi",
+                "jumlah":"74213",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-002",
+                "daerah":"sumatra utara",
+                "status_kemiskinan":"sedang",
+                "jumlah":"128450",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-003",
+                "daerah":"sumatra barat",
+                "status_kemiskinan":"sedang",
+                "jumlah":"68432",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-004",
+                "daerah":"Riau",
+                "status_kemiskinan":"sedang",
+                "jumlah":"49210",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-005",
+                "daerah":"jambi",
+                "status_kemiskinan":"sedang",
+                "jumlah":"36780",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-006",
+                "daerah":"sumatra selatan",
+                "status_kemiskinan":"tinggi",
+                "jumlah":"102345",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-007",
+                "daerah":"bengkulu",
+                "status_kemiskinan":"tinggi",
+                "jumlah":"29120",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-008",
+                "daerah":"lampung",
+                "status_kemiskinan":"sedang",
+                "jumlah":"75400",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-009",
+                "daerah":"bangka belitung",
+                "status_kemiskinan":"rendah",
+                "jumlah":"9120",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-010",
+                "daerah":"kepulauan riau",
+                "status_kemiskinan":"rendah",
+                "jumlah":"12530",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-011",
+                "daerah":"DKI jakarta",
+                "status_kemiskinan":"rendah",
+                "jumlah":"18450",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-012",
+                "daerah":"jawa barat",
+                "status_kemiskinan":"sedang",
+                "jumlah":"221340",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-013",
+                "daerah":"jawa tengah",
+                "status_kemiskinan":"tinggi",
+                "jumlah":"195120",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-014",
+                "daerah":"DI yogyakarta",
+                "status_kemiskinan":"rendah",
+                "jumlah":"16340",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-015",
+                "daerah":"jawa timur",
+                "status_kemiskinan":"sedang",
+                "jumlah":"238900",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-016",
+                "daerah":"banten",
+                "status_kemiskinan":"sedang",
+                "jumlah":"64210",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-017",
+                "daerah":"bali",
+                "status_kemiskinan":"rendah",
+                "jumlah":"18420",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-018",
+                "daerah":"nusa tenggara barat",
+                "status_kemiskinan":"tinggi",
+                "jumlah":"112540",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-019",
+                "daerah":"kalimantan barat",
+                "status_kemiskinan":"sedang",
+                "jumlah":"40120",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-020",
+                "daerah":"kalimantan tengah",
+                "status_kemiskinan":"sedang",
+                "jumlah":"27840",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-021",
+                "daerah":"kalimantan selatan",
+                "status_kemiskinan":"rendah",
+                "jumlah":"21500",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-022",
+                "daerah":"kalimantan timur",
+                "status_kemiskinan":"rendah",
+                "jumlah":"36210",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-023",
+                "daerah":"kalimantan utara",
+                "status_kemiskinan":"rendah",
+                "jumlah":"9410",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-024",
+                "daerah":"sulawesi utara",
+                "status_kemiskinan":"rendah",
+                "jumlah":"17520",
+                "tanggal_falidasi":"2024-08-14"
+            },
+            {
+                "id_data":"BPSK-025",
+                "daerah":"sulawesi tengah",
+                "status_kemiskinan":"sedang",
+                "jumlah":"35810",
+                "tanggal_falidasi":"2024-08-14"
+            }
+        ],
+        "sumber_Badan_Sensus_Penduduk_indonesia": [
+            {
+                "id_data":"BSPI-001",
+                "nama":"ahmad setiawan",
+                "asal_daerah":"aceh",
+                "tgl_lahir":"1998-03-21",
+                "nomor_induk":"3276011998032101"
+            },
+            {
+                "id_data":"BSPI-002",
+                "nama":"Siti Nurhaliza",
+                "asal_daerah":"sulawesi utara",
+                "tgl_lahir":"2001-07-12",
+                "nomor_induk":"1204052001071202"
+            },
+            {
+                "id_data":"BSPI-003",
+                "nama":"budi prasetyo",
+                "asal_daerah":"riau",
+                "tgl_lahir":"1995-11-04",
+                "nomor_induk":"1403011995110403"
+            },
+            {
+                "id_data":"BSPI-004",
+                "nama":"dewi kartika",
+                "asal_daerah":"jambi",
+                "tgl_lahir":"1989-05-16",
+                "nomor_induk":"1502061989051604"
+            },
+            {
+                "id_data":"BSPI-005",
+                "nama":"riski hidayat",
+                "asal_daerah":"sumatra barat",
+                "tgl_lahir":"1992-02-10",
+                "nomor_induk":"1305091992021005"
+            },
+            {
+                "id_data":"BSPI-006",
+                "nama":"mega lestari",
+                "asal_daerah":"lampusng",
+                "tgl_lahir":"2000-10-25",
+                "nomor_induk":"1801072000102506"
+            },
+            {
+                "id_data":"BSPI-007",
+                "nama":"andi saputra",
+                "asal_daerah":"DKI jakarta",
+                "tgl_lahir":"1997-09-13",
+                "nomor_induk":"3173051997091307"
+            },
+            {
+                "id_data":"BSPI-008",
+                "nama":"nur aisyah",
+                "asal_daerah":"jawa barat",
+                "tgl_lahir":"1990-06-02",
+                "nomor_induk":"3201051990060208"
+            },
+            {
+                "id_data":"BSPI-009",
+                "nama":"bayu nugroho",
+                "asal_daerah":"jawa tengah",
+                "tgl_lahir":"1994-12-18",
+                "nomor_induk":"3315031994121809"
+            },
+            {
+                "id_data":"BSPI-010",
+                "nama":"indah permata",
+                "asal_daerah":"DI yogyakarta",
+                "tgl_lahir":"1988-01-30",
+                "nomor_induk":"3402041988013010"
+            },
+            {
+                "id_data":"BSPI-011",
+                "nama":"agus riyanto",
+                "asal_daerah":"jawa timur",
+                "tgl_lahir":"1993-08-14",
+                "nomor_induk":"3511071993081411"
+            },
+            {
+                "id_data":"BSPI-012",
+                "nama":"citra handayani",
+                "asal_daerah":"banten",
+                "tgl_lahir":"1999-11-22",
+                "nomor_induk":"3602011999112212"
+            },
+            {
+                "id_data":"BSPI-013",
+                "nama":"rina marlina",
+                "asal_daerah":"bali",
+                "tgl_lahir":"2002-04-07",
+                "nomor_induk":"5101022002040713"
+            },
+            {
+                "id_data":"BSPI-014",
+                "nama":"hendra wijaya",
+                "asal_daerah":"nusa tenggara barat",
+                "tgl_lahir":"1985-12-29",
+                "nomor_induk":"5203051985122914"
+            },
+            {
+                "id_data":"BSPI-015",
+                "nama":"yuni safitri",
+                "asal_daerah":"nusa tenggara timur",
+                "tgl_lahir":"1996-07-08",
+                "nomor_induk":"5304011996070815"
+            },
+            {
+                "id_data":"BSPI-016",
+                "nama":"arif kuniawan",
+                "asal_daerah":"kalimantan barat",
+                "tgl_lahir":"1991-02-19",
+                "nomor_induk":"6102051991021916"
+            },
+            {
+                "id_data":"BSPI-017",
+                "nama":"maya sari",
+                "asal_daerah":"kalimantan tengah",
+                "tgl_lahir":"1990-10-03",
+                "nomor_induk":"6204061990100317"
+            },
+            {
+                "id_data":"BSPI-018",
+                "nama":"fajar ramadhan",
+                "asal_daerah":"kalimantan tengah",
+                "tgl_lahir":"1997-05-15",
+                "nomor_induk":"6301091997051518"
+            },
+            {
+                "id_data":"BSPI-019",
+                "nama":"putri anggraini",
+                "asal_daerah":"kalimantan timur",
+                "tgl_lahir":"1986-09-11",
+                "nomor_induk":"6402021986091119"
+            },
+            {
+                "id_data":"BSPI-020",
+                "nama":"rahmat husein",
+                "asal_daerah":"sulawesi utara",
+                "tgl_lahir":"1999-01-06",
+                "nomor_induk":"7103051999010620"
+            },
+            {
+                "id_data":"BSPI-021",
+                "nama":"melati kusuma",
+                "asal_daerah":"sulawesi tengah",
+                "tgl_lahir":"1994-11-17",
+                "nomor_induk":"7204061994111721"
+            },
+            {
+                "id_data":"BSPI-022",
+                "nama":"iqbal firmansyah",
+                "asal_daerah":"sulawesi selatan",
+                "tgl_lahir":"1992-03-09",
+                "nomor_induk":"7302071992030922"
+            },
+            {
+                "id_data":"BSPI-023",
+                "nama":"kartini dewi",
+                "asal_daerah":"sulawesi tenggara",
+                "tgl_lahir":"1998-06-26",
+                "nomor_induk":"7401081998062623"
+            },
+            {
+                "id_data":"BSPI-024",
+                "nama":"joko susilo",
+                "asal_daerah":"gorontalo",
+                "tgl_lahir":"1987-04-15",
+                "nomor_induk":"7505091987041524"
+            },
+            {
+                "id_data":"BSPI-025",
+                "nama":"anisa puspita",
+                "asal_daerah":"sulawesi barat",
+                "tgl_lahir":"2001-09-28",
+                "nomor_induk":"7602032001092825"
+            }
+        ],
+        "Sumber_Komisi_Pemberantasan_Korupsi":[
+            {
+                "id_data":"KPK-001",
+                "nama_tersangka":"andi prasetyo",
+                "jumlah_korupsi":"Rp125.000.000.000",
+                "lembaga_dirugikan":"Kementerian Pekerjaan Umum",
+                "hukuman":"20 tahun penjara, denda Rp1 miliar, penyitaan aset"
+            },
+            {
+                "id_data":"KPK-002",
+                "nama_tersangka":"siti ramadhan",
+                "jumlah_korupsi":"Rp78.000.000.000",
+                "lembaga_dirugikan":"Dinas Pendidikan Provinsi",
+                "hukuman":"15 tahun penjara, denda Rp500 juta"
+            },
+            {
+                "id_data":"KPK-003",
+                "nama_tersangka":"budi bandoso",
+                "jumlah_korupsi":"Rp420.000.000.000",
+                "lembaga_dirugikan":"Badan Pengadaan Nasional",
+                "hukuman":"Seumur hidup, denda Rp5 miliar"
+            },
+            {
+                "id_data":"KPK-004",
+                "nama_tersangka":"dewi lestari",
+                "jumlah_korupsi":"Rp56.000.000.000",
+                "lembaga_dirugikan":"RSUD Kabupaten",
+                "hukuman":"12 tahun penjara, denda Rp400 juta"
+            },
+            {
+                "id_data":"KPK-005",
+                "nama_tersangka":"riko haryanto",
+                "jumlah_korupsi":"Rp300.000.000.000",
+                "lembaga_dirugikan":"Kementerian Perhubungan",
+                "hukuman":"20 tahun penjara, denda Rp2 miliar"
+            },
+            {
+                "id_data":"KPK-006",
+                "nama_tersangka":"maya kurnia",
+                "jumlah_korupsi":"Rp95.000.000.000",
+                "lembaga_dirugikan":"Dinas Kesehatan Provinsi",
+                "hukuman":"14 tahun penjara, denda Rp600 juta"
+            },
+            {
+                "id_data":"KPK-007",
+                "nama_tersangka":"fajar nugroho",
+                "jumlah_korupsi":"Rp64.000.000.000",
+                "lembaga_dirugikan":"BUMD Energi",
+                "hukuman":"12 tahun penjara, denda Rp300 juta"
+            },
+            {
+                "id_data":"KPK-008",
+                "nama_tersangka":"intan pragnan",
+                "jumlah_korupsi":"Rp210.000.000.000",
+                "lembaga_dirugikan":"Kementerian Pertanian",
+                "hukuman":"18 tahun penjara, denda Rp1,5 miliar"
+            },
+            {
+                "id_data":"KPK-009",
+                "nama_tersangka":"raden sutanto",
+                "jumlah_korupsi":"Rp47.000.000.000",
+                "lembaga_dirugikan":"Kantor Pajak Daerah",
+                "hukuman":"10 tahun penjara, denda Rp250 juta"
+            },
+            {
+                "id_data":"KPK-010",
+                "nama_tersangka":"nina marlina",
+                "jumlah_korupsi":"Rp33.000.000.000",
+                "lembaga_dirugikan":"Dinas Sosial Kabupaten",
+                "hukuman":"8 tahun penjara, denda Rp200 juta"
+            },
+            {
+                "id_data":"KPK-011",
+                "nama_tersangka":"hendra wijaya",
+                "jumlah_korupsi":"Rp150.000.000.000",
+                "lembaga_dirugikan":"Kementerian Energ",
+                "hukuman":"16 tahun penjara, denda Rp1 miliar"
+            },
+            {
+                "id_data":"KPK-012",
+                "nama_tersangka":"lia salsabila",
+                "jumlah_korupsi":"Rp89.000.000.000",
+                "lembaga_dirugikan":"BUMN Perdagangan",
+                "hukuman":"14 tahun penjara, denda Rp500 juta"
+            },
+            {
+                "id_data":"KPK-013",
+                "nama_tersangka":"tono prakoso",
+                "jumlah_korupsi":"Rp27.000.000.000",
+                "lembaga_dirugikan":"Dinas Perumahan Rakyat",
+                "hukuman":"7 tahun penjara, denda Rp150 juta"
+            },
+            {
+                "id_data":"KPK-014",
+                "nama_tersangka":"sari putri",
+                "jumlah_korupsi":"Rp112.000.000.000",
+                "lembaga_dirugikan":"Kementerian Kesehatan",
+                "hukuman":"15 tahun penjara, denda Rp800 juta"
+            },
+            {
+                "id_data":"KPK-015",
+                "nama_tersangka":"wawan setiawan",
+                "jumlah_korupsi":"Rp52.000.000.000",
+                "lembaga_dirugikan":"DPRD Provinsi",
+                "hukuman":"11 tahun penjara, denda Rp300 juta"
+            },
+            {
+                "id_data":"KPK-016",
+                "nama_tersangka":"nadia karina",
+                "jumlah_korupsi":"Rp76.000.000.000",
+                "lembaga_dirugikan":"Dinas Lingkungan Hidup",
+                "hukuman":"12 tahun penjara, denda Rp350 juta"
+            },
+            {
+                "id_data":"KPK-017",
+                "nama_tersangka":"guntur pranowo",
+                "jumlah_korupsi":" Rp98.000.000.000",
+                "lembaga_dirugikan":"Kementerian Perdagangan",
+                "hukuman":"15 tahun penjara, denda Rp700 juta"
+            },
+            {
+                "id_data":"KPK-018",
+                "nama_tersangka":"eka purwantoro",
+                "jumlah_korupsi":"Rp430.000.000.000",
+                "lembaga_dirugikan":"Proyek Infrastruktur Nasional",
+                "hukuman":"Seumur hidup, denda Rp5 miliar"
+            },
+            {
+                "id_data":"KPK-019",
+                "nama_tersangka":"yuni hartono",
+                "jumlah_korupsi":"Rp31.000.000.000",
+                "lembaga_dirugikan":"Badan Penanggulangan Bencana",
+                "hukuman":"9 tahun penjara, denda Rp200 juta"
+            },
+            {
+                "id_data":"KPK-020",
+                "nama_tersangka":"rizal fahmi",
+                "jumlah_korupsi":"Rp66.000.000.000",
+                "lembaga_dirugikan":"Kementerian Pendidikan Tinggi",
+                "hukuman":"12 tahun penjara, denda Rp400 juta"
+            },
+            {
+                "id_data":"KPK-021",
+                "nama_tersangka":"putri anggraeni",
+                "jumlah_korupsi":"Rp24.000.000.000",
+                "lembaga_dirugikan":"Dinas Pariwisata",
+                "hukuman":"6 tahun penjara, denda Rp100 juta"
+            },
+            {
+                "id_data":"KPK-022",
+                "nama_tersangka":"surya lesmana",
+                "jumlah_korupsi":"Rp175.000.000.000",
+                "lembaga_dirugikan":"Kementerian Perindustrian",
+                "hukuman":"18 tahun penjara, denda Rp1,2 miliar"
+            },
+            {
+                "id_data":"KPK-023",
+                "nama_tersangka":"melly oktavian",
+                "jumlah_korupsi":"Rp5.200.000.000",
+                "lembaga_dirugikan":"Dana BOS Sekolah Negeri",
+                "hukuman":"5 tahun penjara, denda Rp50 juta"
+            },
+            {
+                "id_data":"KPK-024",
+                "nama_tersangka":"deni saputra",
+                "jumlah_korupsi":"Rp99.000.000.000",
+                "lembaga_dirugikan":"Kementerian Kelautan",
+                "hukuman":"14 tahun penjara, denda Rp600 juta"
+            },
+            {
+                "id_data":"KPK-025",
+                "nama_tersangka":"vina marlina",
+                "jumlah_korupsi":"Rp68.000.000.000",
+                "lembaga_dirugikan":"Badan Litbang Nasional",
+                "hukuman":"12 tahun penjara, denda Rp350 juta"
+            }
+        ]
+    } 
+}
